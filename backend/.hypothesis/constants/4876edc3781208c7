@@ -1,0 +1,4 @@
+# file: C:\Viveka\viveka\backend\app\services\report_service.py
+# hypothesis_version: 6.151.9
+
+[0.2, 0.3, 0.4, 0.5, 0.6, 2.2, 3.5, 404, 500, 65536, '#4A90D9', '#F0F4FA', 'ALIGN', 'Algorithm Applied', 'Attribute', 'BACKGROUND', 'BOTTOMPADDING', 'Bias Metrics', 'CENTER', 'Content-Disposition', 'DIR (corr)', 'DIR (orig)', 'Dataset ID', 'Domain', 'EOD (corr)', 'EOD (orig)', 'FONTNAME', 'FONTSIZE', 'Flagged', 'GRID', 'Generated At', 'Heading1', 'Heading2', 'Helvetica', 'Helvetica-Bold', 'MIDDLE', 'N/A', 'No', 'Normal', 'ROWBACKGROUNDS', 'SPD (corr)', 'SPD (orig)', 'TEXTCOLOR', 'TOPPADDING', 'Unknown attribute', 'VALIGN', 'Viveka Bias Report', 'Yes', 'algorithm_applied', 'application/pdf', 'attribute', 'corrected_metrics', 'disadvantaged_group', 'domain', 'explanation', 'explanations', 'explanations.json', 'flagged', 'is_fallback', 'metrics', 'metrics.json', 'r', 'rb', 'real_world_impact', 'text/csv', 'utf-8']

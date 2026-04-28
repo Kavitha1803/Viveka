@@ -1,0 +1,4 @@
+# file: C:\Viveka\viveka\backend\app\services\bias_correction.py
+# hypothesis_version: 6.151.9
+
+[0.0, 1.0, 100, 400, 404, 422, 'Reweighing', '_weight', 'hiring', 'original.csv', 'reweighing']

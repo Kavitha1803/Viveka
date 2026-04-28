@@ -1,0 +1,4 @@
+# file: C:\Viveka\viveka\backend\app\routes\upload.py
+# hypothesis_version: 6.151.9
+
+['/upload', 'upload']

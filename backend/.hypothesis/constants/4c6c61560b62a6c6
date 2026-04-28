@@ -1,0 +1,4 @@
+# file: C:\Viveka\viveka\backend\app\services\upload_service.py
+# hypothesis_version: 6.151.9
+
+[200, 400, 1024, '(no extension)', '.csv', ';', 'application/csv', 'original.csv', 'text/csv', 'wb']

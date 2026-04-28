@@ -1,0 +1,4 @@
+# file: C:\Viveka\viveka\backend\app\services\bias_detection.py
+# hypothesis_version: 6.151.9
+
+[0.0, 0.8, 1.0, 1.25, 400, 404, 500, 'metrics.json', 'original.csv', 'w']

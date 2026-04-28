@@ -1,0 +1,4 @@
+# file: C:\Viveka\viveka\backend\app\core\config.py
+# hypothesis_version: 6.151.9
+
+['/tmp/viveka_sessions', 'GEMINI_API_KEY', 'TEMP_DIR']
